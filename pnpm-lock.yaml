@@ -24,6 +24,9 @@ importers:
 
   packages/backend:
     dependencies:
+      '@blurple-canvas-web/types':
+        specifier: workspace:*
+        version: link:../types
       '@dotenvx/dotenvx':
         specifier: ^1.61.0
         version: 1.61.0
@@ -67,9 +70,6 @@ importers:
         specifier: ^4.3.6
         version: 4.3.6
     devDependencies:
-      '@blurple-canvas-web/types':
-        specifier: workspace:*
-        version: link:../types
       '@testcontainers/postgresql':
         specifier: ^11.14.0
         version: 11.14.0
