@@ -1,4 +1,4 @@
-import type {
+import {
   DiscordGuildRecord,
   DiscordUserProfile,
   Frame,
