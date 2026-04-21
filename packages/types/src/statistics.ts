@@ -1,12 +1,12 @@
 import { CanvasInfo } from "./canvasInfo";
-import { PaletteColor } from "./palette";
+import { PaletteColorSummary } from "./palette";
 
 export interface UserStats {
   userId: string;
   canvasId: CanvasInfo["id"];
   totalPixels?: number;
   rank?: number;
-  mostFrequentColor?: PaletteColor;
+  mostFrequentColor?: PaletteColorSummary;
   // placeFrequency?: string;  // Not currently supported by Prisma
   mostRecentTimestamp?: string;
 }
