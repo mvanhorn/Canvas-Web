@@ -1,4 +1,5 @@
 import { CanvasInfo } from "./canvasInfo";
+import { PaletteColor } from "./palette";
 
 export interface UserStats {
   userId: string;

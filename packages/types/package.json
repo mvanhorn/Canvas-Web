@@ -2,7 +2,8 @@
   "name": "@blurple-canvas-web/types",
   "description": "Types package Blurple Canvas Web",
   "version": "0.1.0",
-  "main": "src/index.ts",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
   "private": true,
   "contributors": [
     "Aaron Guo <aaronjoshguo@gmail.com>",
